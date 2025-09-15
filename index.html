@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mee</title>
+       <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styel.css">
+</head>
+<body>
+    
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container py-4">
+    <div class="d-flex align-items-center">
+      <img src="images/logo@2x.png" class="w-25" alt="">
+      <div class="ms-3">
+<h4 class="fw-bold">Weather</h4>
+   <h6 class="fw-bold">tagline goes here</h6>
+      </div>
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-5">
+        <li class="nav-item">
+          <a class="nav-link active text-center" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-center" href="#">News</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link text-center" href="#">Live cameras</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link text-center" href="#">Photos</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link text-center" href="cont.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header>
+<div class="container d-flex justify-content-center align-items-center ">
+
+<div class="container d-flex justify-content-center align-items-center mt-5">
+  <div class="position-relative w-75">
+    <input type="text" id="searchInput" class="form-control bg-dark text-white rounded-pill p-3   border-0" placeholder="Find your location...">
+    <button id="searchBtn" class="btn btn-primary position-absolute top-50 end-0 translate-middle-y me-2 px-4 py-2  rounded-pill">
+      Find
+    </button>
+  </div>
+</div>
+
+</div>
+  
+
+
+</header>
+
+<section class="container hambozo">
+  <div class="row g-0 mt-5">
+    <div class="col-lg-4  ">
+  <div class="rounded-start-4 overflow-hidden">
+  <div id="day1" class="card-header  bg-primary-subtle fw-bold ps-2 text-center p-1">
+  </div>
+  <div class=" bg-dark text-white text-center py-4 ">
+    <h5 id="city"></h5>
+    <h1 id="temp"></h1>
+    <img id="icon" src="images/116.png" class="w-25" alt="">
+    <h6 id="condition" class="text-primary">Clear</h6>
+  <div class="d-flex gap-4 justify-content-center">
+   <div>
+ <img src="images/icon-umberella.png" alt="">
+ <span class="fw-bold">20%</span>
+    </div>
+      <div>
+ <img src="images/icon-wind.png" alt="">
+ <span class="fw-bold">18km/h</span>
+    </div>
+      <div>
+ <img src="images/icon-compass.png" alt="">
+ <span class="fw-bold">East</span>
+    </div>
+  </div>
+ 
+   
+  </div>
+</div>
+
+
+    </div>
+
+     <div class="col-lg-4 ">
+  <div>
+  <div id="day2" class="card-header bg-warning-subtle fw-bold p-1 text-center"></div>
+  <div class=" bg-soft text-white text-center py-5 ">
+   <img id="icon1" src="images/113 (1).png" class="py-2 " alt="">
+    <h2 id="maxtemp1">38.4oC</h2>
+    <h4 id="mintemp1">24.4o</h4>
+    <h6 id="condition1" class="text-primary py-1">Sunny</h6>
+  </div>
+</div>
+
+
+    </div>
+
+        <div class="col-lg-4">
+  <div class="rounded-end-4 overflow-hidden">
+  <div id="day3" class="card-header bg-primary-subtle fw-bold p-1 text-center"></div>
+  <div class=" bg-dark text-white text-center py-5 ">
+   <img id="icon2" src="images/113 (1).png" class="py-2 " alt="">
+    <h2 id="maxtemp2">38.4oC</h2>
+    <h4 id="mintemp2">24.4o</h4>
+    <h6 id="condition2" class="text-primary py-1">Sunny</h6>
+  </div>
+</div>
+
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="bg-dark py-5 mt-5">
+  <div class="container d-flex align-items-center ">
+<div class=" container ">
+  <div class="position-relative w-75">
+    <input type="text" class="form-control bg-black text-white rounded-pill p-3   border-0" placeholder="
+Enter your email to subscribe...">
+    <button class="btn btn-primary position-absolute top-50 end-0 translate-middle-y me-2 px-4 py-2  rounded-pill">
+      Subscribe
+    </button>
+  </div>
+  <h6 class="text-white-50 mt-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</h6>
+
+</div>
+
+  <div class="d-flex gap-3 ">
+               <div class="ic d-flex justify-content-center align-items-center ">
+<i class="fa-brands fa-facebook-f "></i>
+</div>
+     <div class="ic d-flex justify-content-center align-items-center ">
+<i class="fa-brands fa-twitter "></i>
+</div>
+     <div class="ic d-flex justify-content-center align-items-center ">
+<i class="fa-brands fa-pinterest "></i>
+</div>
+     <div class="ic d-flex justify-content-center align-items-center ">
+<i class="fa-brands fa-linkedin-in "></i>
+</div>
+        </div>
+  </div>
+
+  
+</footer>
+
+    <script src="css/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
